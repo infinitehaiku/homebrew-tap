@@ -3,18 +3,18 @@ class IhMcp < Formula
   desc "Read-only MCP server for Infinite Haiku observability"
   homepage "https://infinitehaiku.com/docs/connect-ai-agent"
   # macOS (one universal archive); Linux overrides it per CPU below.
-  url "https://infinitehaiku.com/download/ih-mcp/0.13.0/ih-mcp-macos-universal.tar.gz"
-  sha256 "22f419d9bc7d8a34d9172b8852cfc68749f08720d3078b4a9f0a83c2a422a3e9"
+  url "https://infinitehaiku.com/download/ih-mcp/0.14.0/ih-mcp-macos-universal.tar.gz"
+  sha256 "0a3d2bd8eb759c334361ebb669d44f3180e2bde310427d61cc4a3070a4cb7d8e"
   license :cannot_represent
 
   on_linux do
     on_intel do
-      url "https://infinitehaiku.com/download/ih-mcp/0.13.0/ih-mcp-linux-x86_64.tar.gz"
-      sha256 "87e200400f71f2b5b65ced1dd44b408512ea6a37fe5378284ec7d7721233f553"
+      url "https://infinitehaiku.com/download/ih-mcp/0.14.0/ih-mcp-linux-x86_64.tar.gz"
+      sha256 "dc8e95b25baef609d618d4a9b3cb88c5bafe95d4b9b54cae29f02473a8f97d93"
     end
     on_arm do
-      url "https://infinitehaiku.com/download/ih-mcp/0.13.0/ih-mcp-linux-arm64.tar.gz"
-      sha256 "e9fa6584ec46d3e40501dc00e0f45db6e0fa9c3c63a75f89e641500a05c57da9"
+      url "https://infinitehaiku.com/download/ih-mcp/0.14.0/ih-mcp-linux-arm64.tar.gz"
+      sha256 "ed736bfbd1a628f5cf55435f1971e616e00b63c245c9b156c8cb5858d425473f"
     end
   end
 
